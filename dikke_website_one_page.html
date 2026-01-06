@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dikke Website</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b0f14;--card:#121826;--acc:#00e5ff;--txt:#e8eef5;--mut:#8fa3b8;
+    }
+    *{box-sizing:border-box} body{margin:0;font-family:Inter,system-ui;background:radial-gradient(1200px 600px at 80% -10%,#10203a,transparent),var(--bg);color:var(--txt)}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:1200px;margin:auto;padding:32px}
+    .nav{display:flex;justify-content:space-between;align-items:center}
+    .logo{font-weight:800;letter-spacing:.5px}
+    .btn{background:linear-gradient(135deg,#00e5ff,#7cffc7);color:#001;padding:12px 18px;border-radius:12px;font-weight:700}
+    .hero{display:grid;grid-template-columns:1.2fr .8fr;gap:32px;align-items:center;margin:64px 0}
+    .glass{background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02));backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.08);border-radius:24px}
+    h1{font-size:clamp(32px,5vw,56px);line-height:1.05;margin:0}
+    p{color:var(--mut)}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .card{padding:24px}
+    .badge{display:inline-block;padding:6px 10px;border-radius:999px;background:#0ff2;color:var(--acc);font-weight:700}
+    .mock{height:320px;border-radius:20px;background:linear-gradient(135deg,#0ff3,#7cffc73);display:flex;align-items:center;justify-content:center;font-weight:800}
+    footer{opacity:.7;text-align:center;padding:32px}
+    @media(max-width:900px){.hero{grid-template-columns:1fr}.grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="nav">
+      <div class="logo">PIETER.DEV</div>
+      <a class="btn" href="#start">Start</a>
+    </div>
+
+    <section class="hero">
+      <div class="glass card">
+        <span class="badge">Dikke site</span>
+        <h1>Een strakke, moderne website<br/>direct gegenereerd 🔥</h1>
+        <p>Perfect als landingpage voor games, teams, Roblox-projecten of portfolio’s.</p>
+        <div style="margin-top:20px;display:flex;gap:12px">
+          <a class="btn" href="#features">Features</a>
+          <a class="btn" style="background:#1b2436;color:var(--txt)" href="#deploy">Publiceren</a>
+        </div>
+      </div>
+      <div class="glass mock">LIVE PREVIEW</div>
+    </section>
+
+    <section id="features" class="grid">
+      <div class="glass card"><h3>⚡ Snel</h3><p>Pure HTML/CSS, laadt instant.</p></div>
+      <div class="glass card"><h3>🎨 Modern</h3><p>Glassmorphism & gradients.</p></div>
+      <div class="glass card"><h3>📱 Responsive</h3><p>Werkt op mobiel & desktop.</p></div>
+    </section>
+
+    <section id="deploy" class="glass card" style="margin-top:32px">
+      <h3>🚀 Online zetten (link maken)</h3>
+      <p>Upload dit bestand naar <b>GitHub Pages</b> of <b>Netlify</b> en je hebt meteen een link.</p>
+    </section>
+
+  </div>
+  <footer>© 2026 – gegenereerd door ChatGPT</footer>
+</body>
+</html>
